@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.50.1",
-    "@vitejs/plugin-vue": "^5.2.1",
+    "@vitejs/plugin-vue": "^6.0.2",
     "dotenv": "^16.4.7",
     "eslint": "^9.21.0",
     "eslint-plugin-vue": "^10.2.0",
